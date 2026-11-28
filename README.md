@@ -19,13 +19,3 @@ NextWatch provides a beautiful cross-platform experience with two distinct user 
 
 ---
 
-## 🛠️ Technical Architecture & Stack
-
-This project is built using modern frontend engineering methodologies, maximizing performance and eliminating unnecessary backend overhead.
-
-### Frontend Layer
-* **HTML5:** Strong semantic structures for top-tier accessibility and solid SEO foundation.
-* **CSS3 / Tailwind CSS:** Custom dark-themed luxury components, smooth grid dynamics, and fully responsive layouts. *(Adjust if vanilla CSS/Tailwind was used)*
-* **JavaScript (ES6+):** Async/Await API handling, heavy state management for UI rendering, and dynamic routing logic.
-
-
